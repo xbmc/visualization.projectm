@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/visualization.starburst"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/visualization.starburst.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/visualization.starburst-complete.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/c59db7f911c5248c1a9d8dbb741aad21/visualization.starburst-build.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/c59db7f911c5248c1a9d8dbb741aad21/visualization.starburst-configure.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/c59db7f911c5248c1a9d8dbb741aad21/visualization.starburst-download.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/c59db7f911c5248c1a9d8dbb741aad21/visualization.starburst-forcebuild.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/c59db7f911c5248c1a9d8dbb741aad21/visualization.starburst-install.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/c59db7f911c5248c1a9d8dbb741aad21/visualization.starburst-mkdir.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/c59db7f911c5248c1a9d8dbb741aad21/visualization.starburst-patch.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/c59db7f911c5248c1a9d8dbb741aad21/visualization.starburst-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"visualization.starburst"
+		],
+		"name" : "visualization.starburst"
+	}
+}

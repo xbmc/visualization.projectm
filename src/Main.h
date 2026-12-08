@@ -42,6 +42,8 @@ d4rk@xbmc.org
 
 #pragma once
 
+#include "FramePacer.h"
+
 #include <kodi/addon-instance/Visualization.h>
 #include <mutex>
 
@@ -85,6 +87,10 @@ private:
   bool m_lastLockStatus;
   bool m_shutdown = false;
 
+  // Frame pacing: Kodi calls Render() at display refresh rate; presets expect ~30 fps.
+  CFramePacer m_pacer;
+  int m_targetFps = defaultFps;
+
 #ifdef _WIN32
   bool m_presetsSet = false;
 #endif
@@ -93,6 +99,9 @@ private:
   const static int maxSamples=512;
   const static int texsize=512;
   const static int gx=40,gy=30;
-  const static int fps=100;
+  // Milkdrop (and therefore most presets) is tuned for ~30 fps.
+  const static int defaultFps=30;
+  const static int minFps=10;
+  const static int maxFps=120;
 };
 

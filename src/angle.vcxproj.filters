@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\cc798289a60f0cc2bd23b5da310294d3\angle-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\cc798289a60f0cc2bd23b5da310294d3\angle-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\cc798289a60f0cc2bd23b5da310294d3\angle-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\cc798289a60f0cc2bd23b5da310294d3\angle-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\cc798289a60f0cc2bd23b5da310294d3\angle-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\cc798289a60f0cc2bd23b5da310294d3\angle-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\cc798289a60f0cc2bd23b5da310294d3\angle-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\520e4ee9026c1764bac2106fb4bd4d44\angle-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\7bc1c52cce40debe878f5249867b7ab0\angle.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\kodi\cmake\addons\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\angle" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{BA55E479-B572-3E9F-95AE-DA065A0F9B7F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

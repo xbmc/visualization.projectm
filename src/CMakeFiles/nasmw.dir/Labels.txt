@@ -1,0 +1,13 @@
+# Target labels
+ nasmw
+# Source files and their labels
+D:/kodiDev/visualization.projectm/src/CMakeFiles/nasmw
+D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/nasmw.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/nasmw-complete.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/62ad82dfb05e2eaf158926fb6b2dbe2d/nasmw-build.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/62ad82dfb05e2eaf158926fb6b2dbe2d/nasmw-configure.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/62ad82dfb05e2eaf158926fb6b2dbe2d/nasmw-download.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/62ad82dfb05e2eaf158926fb6b2dbe2d/nasmw-install.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/62ad82dfb05e2eaf158926fb6b2dbe2d/nasmw-mkdir.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/62ad82dfb05e2eaf158926fb6b2dbe2d/nasmw-patch.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/62ad82dfb05e2eaf158926fb6b2dbe2d/nasmw-update.rule

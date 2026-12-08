@@ -1,0 +1,14 @@
+# Target labels
+ visualization.spectrum
+# Source files and their labels
+D:/kodiDev/visualization.projectm/src/CMakeFiles/visualization.spectrum
+D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/visualization.spectrum.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/visualization.spectrum-complete.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/6d24f475b1ef2244cc708c56bcc6bb48/visualization.spectrum-build.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/6d24f475b1ef2244cc708c56bcc6bb48/visualization.spectrum-configure.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/6d24f475b1ef2244cc708c56bcc6bb48/visualization.spectrum-download.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/6d24f475b1ef2244cc708c56bcc6bb48/visualization.spectrum-forcebuild.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/6d24f475b1ef2244cc708c56bcc6bb48/visualization.spectrum-install.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/6d24f475b1ef2244cc708c56bcc6bb48/visualization.spectrum-mkdir.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/6d24f475b1ef2244cc708c56bcc6bb48/visualization.spectrum-patch.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/6d24f475b1ef2244cc708c56bcc6bb48/visualization.spectrum-update.rule

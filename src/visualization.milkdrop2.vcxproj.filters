@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\f7b155bfcb7bdbd9dbea333335341f2e\visualization.milkdrop2-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\f7b155bfcb7bdbd9dbea333335341f2e\visualization.milkdrop2-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\f7b155bfcb7bdbd9dbea333335341f2e\visualization.milkdrop2-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\f7b155bfcb7bdbd9dbea333335341f2e\visualization.milkdrop2-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\f7b155bfcb7bdbd9dbea333335341f2e\visualization.milkdrop2-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\f7b155bfcb7bdbd9dbea333335341f2e\visualization.milkdrop2-forcebuild.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\f7b155bfcb7bdbd9dbea333335341f2e\visualization.milkdrop2-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\f7b155bfcb7bdbd9dbea333335341f2e\visualization.milkdrop2-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\520e4ee9026c1764bac2106fb4bd4d44\visualization.milkdrop2-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\7bc1c52cce40debe878f5249867b7ab0\visualization.milkdrop2.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\kodi\cmake\addons\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\visualization.milkdrop2" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{BA55E479-B572-3E9F-95AE-DA065A0F9B7F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

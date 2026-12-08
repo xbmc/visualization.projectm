@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/projectm"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/projectm.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/projectm-complete.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/a954dd910d4517111c83f80509a3c1cb/projectm-build.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/a954dd910d4517111c83f80509a3c1cb/projectm-configure.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/a954dd910d4517111c83f80509a3c1cb/projectm-download.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/a954dd910d4517111c83f80509a3c1cb/projectm-install.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/a954dd910d4517111c83f80509a3c1cb/projectm-mkdir.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/a954dd910d4517111c83f80509a3c1cb/projectm-patch.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/a954dd910d4517111c83f80509a3c1cb/projectm-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"projectm"
+		],
+		"name" : "projectm"
+	}
+}

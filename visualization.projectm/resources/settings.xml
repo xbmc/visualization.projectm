@@ -88,12 +88,23 @@
             <formatlabel>30050</formatlabel>
           </control>
         </setting>
+        <setting id="max_fps" type="integer" label="30031" help="0">
+          <default>30</default>
+          <constraints>
+            <minimum>15</minimum>
+            <step>5</step>
+            <maximum>60</maximum>
+          </constraints>
+          <control type="spinner" format="string">
+            <formatlabel>30052</formatlabel>
+          </control>
+        </setting>
         <setting id="beat_sens" type="integer" label="30008" help="0">
           <default>20</default>
           <constraints>
             <minimum>0</minimum>
-            <step>10</step>
-            <maximum>100</maximum>
+            <step>1</step>
+            <maximum>25</maximum>
           </constraints>
           <control type="spinner" format="string">
             <formatlabel>30051</formatlabel>

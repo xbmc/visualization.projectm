@@ -1,0 +1,13 @@
+# Target labels
+ angle
+# Source files and their labels
+D:/kodiDev/visualization.projectm/src/CMakeFiles/angle
+D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/angle.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/angle-complete.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/cc798289a60f0cc2bd23b5da310294d3/angle-build.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/cc798289a60f0cc2bd23b5da310294d3/angle-configure.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/cc798289a60f0cc2bd23b5da310294d3/angle-download.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/cc798289a60f0cc2bd23b5da310294d3/angle-install.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/cc798289a60f0cc2bd23b5da310294d3/angle-mkdir.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/cc798289a60f0cc2bd23b5da310294d3/angle-patch.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/cc798289a60f0cc2bd23b5da310294d3/angle-update.rule

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\301e24d99ca0e020b0a017a488578a6d\visualization.waveform-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\301e24d99ca0e020b0a017a488578a6d\visualization.waveform-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\301e24d99ca0e020b0a017a488578a6d\visualization.waveform-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\301e24d99ca0e020b0a017a488578a6d\visualization.waveform-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\301e24d99ca0e020b0a017a488578a6d\visualization.waveform-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\301e24d99ca0e020b0a017a488578a6d\visualization.waveform-forcebuild.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\301e24d99ca0e020b0a017a488578a6d\visualization.waveform-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\301e24d99ca0e020b0a017a488578a6d\visualization.waveform-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\520e4ee9026c1764bac2106fb4bd4d44\visualization.waveform-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\7bc1c52cce40debe878f5249867b7ab0\visualization.waveform.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\kodi\cmake\addons\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\visualization.waveform" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{BA55E479-B572-3E9F-95AE-DA065A0F9B7F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/glm"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/glm.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/glm-complete.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/4fb74fb061f36732c64bdd1c6b85bb39/glm-build.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/4fb74fb061f36732c64bdd1c6b85bb39/glm-configure.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/4fb74fb061f36732c64bdd1c6b85bb39/glm-download.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/4fb74fb061f36732c64bdd1c6b85bb39/glm-install.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/4fb74fb061f36732c64bdd1c6b85bb39/glm-mkdir.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/4fb74fb061f36732c64bdd1c6b85bb39/glm-patch.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/4fb74fb061f36732c64bdd1c6b85bb39/glm-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"glm"
+		],
+		"name" : "glm"
+	}
+}

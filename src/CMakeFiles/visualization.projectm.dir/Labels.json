@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/visualization.projectm"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/visualization.projectm.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/visualization.projectm-complete.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/d4424b57d1518b93e27d9dfaef7c3731/visualization.projectm-build.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/d4424b57d1518b93e27d9dfaef7c3731/visualization.projectm-configure.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/d4424b57d1518b93e27d9dfaef7c3731/visualization.projectm-download.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/d4424b57d1518b93e27d9dfaef7c3731/visualization.projectm-forcebuild.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/d4424b57d1518b93e27d9dfaef7c3731/visualization.projectm-install.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/d4424b57d1518b93e27d9dfaef7c3731/visualization.projectm-mkdir.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/d4424b57d1518b93e27d9dfaef7c3731/visualization.projectm-patch.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/d4424b57d1518b93e27d9dfaef7c3731/visualization.projectm-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"visualization.projectm"
+		],
+		"name" : "visualization.projectm"
+	}
+}

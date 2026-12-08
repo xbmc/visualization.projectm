@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/angle"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/angle.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/angle-complete.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/cc798289a60f0cc2bd23b5da310294d3/angle-build.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/cc798289a60f0cc2bd23b5da310294d3/angle-configure.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/cc798289a60f0cc2bd23b5da310294d3/angle-download.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/cc798289a60f0cc2bd23b5da310294d3/angle-install.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/cc798289a60f0cc2bd23b5da310294d3/angle-mkdir.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/cc798289a60f0cc2bd23b5da310294d3/angle-patch.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/cc798289a60f0cc2bd23b5da310294d3/angle-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"angle"
+		],
+		"name" : "angle"
+	}
+}

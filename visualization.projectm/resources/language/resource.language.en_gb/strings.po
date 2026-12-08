@@ -128,7 +128,11 @@ msgctxt "#30030"
 msgid "Eyetune"
 msgstr ""
 
-#empty strings from id 30031 to 30049
+msgctxt "#30031"
+msgid "Maximum Frame Rate"
+msgstr ""
+
+#empty strings from id 30032 to 30049
 #setting value formats
 
 msgctxt "#30050"
@@ -137,4 +141,8 @@ msgstr ""
 
 msgctxt "#30051"
 msgid "{0:d} %"
+msgstr ""
+
+msgctxt "#30052"
+msgid "{0:d} fps"
 msgstr ""

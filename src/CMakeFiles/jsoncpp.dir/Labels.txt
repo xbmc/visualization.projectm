@@ -1,0 +1,13 @@
+# Target labels
+ jsoncpp
+# Source files and their labels
+D:/kodiDev/visualization.projectm/src/CMakeFiles/jsoncpp
+D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/jsoncpp.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/jsoncpp-complete.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/16d98be04882e909b6cd566d6c60e4a2/jsoncpp-build.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/16d98be04882e909b6cd566d6c60e4a2/jsoncpp-configure.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/16d98be04882e909b6cd566d6c60e4a2/jsoncpp-download.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/16d98be04882e909b6cd566d6c60e4a2/jsoncpp-install.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/16d98be04882e909b6cd566d6c60e4a2/jsoncpp-mkdir.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/16d98be04882e909b6cd566d6c60e4a2/jsoncpp-patch.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/16d98be04882e909b6cd566d6c60e4a2/jsoncpp-update.rule

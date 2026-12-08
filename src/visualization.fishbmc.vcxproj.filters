@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\25e7280a120a49de2ee058ca8d24d424\visualization.fishbmc-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\25e7280a120a49de2ee058ca8d24d424\visualization.fishbmc-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\25e7280a120a49de2ee058ca8d24d424\visualization.fishbmc-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\25e7280a120a49de2ee058ca8d24d424\visualization.fishbmc-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\25e7280a120a49de2ee058ca8d24d424\visualization.fishbmc-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\25e7280a120a49de2ee058ca8d24d424\visualization.fishbmc-forcebuild.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\25e7280a120a49de2ee058ca8d24d424\visualization.fishbmc-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\25e7280a120a49de2ee058ca8d24d424\visualization.fishbmc-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\520e4ee9026c1764bac2106fb4bd4d44\visualization.fishbmc-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\7bc1c52cce40debe878f5249867b7ab0\visualization.fishbmc.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\kodi\cmake\addons\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\visualization.fishbmc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{BA55E479-B572-3E9F-95AE-DA065A0F9B7F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

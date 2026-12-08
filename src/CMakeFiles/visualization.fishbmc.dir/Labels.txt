@@ -1,0 +1,14 @@
+# Target labels
+ visualization.fishbmc
+# Source files and their labels
+D:/kodiDev/visualization.projectm/src/CMakeFiles/visualization.fishbmc
+D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/visualization.fishbmc.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/visualization.fishbmc-complete.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/25e7280a120a49de2ee058ca8d24d424/visualization.fishbmc-build.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/25e7280a120a49de2ee058ca8d24d424/visualization.fishbmc-configure.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/25e7280a120a49de2ee058ca8d24d424/visualization.fishbmc-download.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/25e7280a120a49de2ee058ca8d24d424/visualization.fishbmc-forcebuild.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/25e7280a120a49de2ee058ca8d24d424/visualization.fishbmc-install.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/25e7280a120a49de2ee058ca8d24d424/visualization.fishbmc-mkdir.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/25e7280a120a49de2ee058ca8d24d424/visualization.fishbmc-patch.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/25e7280a120a49de2ee058ca8d24d424/visualization.fishbmc-update.rule

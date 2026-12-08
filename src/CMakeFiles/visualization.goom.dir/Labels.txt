@@ -1,0 +1,14 @@
+# Target labels
+ visualization.goom
+# Source files and their labels
+D:/kodiDev/visualization.projectm/src/CMakeFiles/visualization.goom
+D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/visualization.goom.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/visualization.goom-complete.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/78b441adc55a0865a3c1ee2b5267a19d/visualization.goom-build.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/78b441adc55a0865a3c1ee2b5267a19d/visualization.goom-configure.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/78b441adc55a0865a3c1ee2b5267a19d/visualization.goom-download.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/78b441adc55a0865a3c1ee2b5267a19d/visualization.goom-forcebuild.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/78b441adc55a0865a3c1ee2b5267a19d/visualization.goom-install.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/78b441adc55a0865a3c1ee2b5267a19d/visualization.goom-mkdir.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/78b441adc55a0865a3c1ee2b5267a19d/visualization.goom-patch.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/78b441adc55a0865a3c1ee2b5267a19d/visualization.goom-update.rule

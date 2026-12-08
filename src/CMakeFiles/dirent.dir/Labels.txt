@@ -1,0 +1,13 @@
+# Target labels
+ dirent
+# Source files and their labels
+D:/kodiDev/visualization.projectm/src/CMakeFiles/dirent
+D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/dirent.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/dirent-complete.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/5526b306d1505ec2dbcb21646df856e6/dirent-build.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/5526b306d1505ec2dbcb21646df856e6/dirent-configure.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/5526b306d1505ec2dbcb21646df856e6/dirent-download.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/5526b306d1505ec2dbcb21646df856e6/dirent-install.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/5526b306d1505ec2dbcb21646df856e6/dirent-mkdir.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/5526b306d1505ec2dbcb21646df856e6/dirent-patch.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/5526b306d1505ec2dbcb21646df856e6/dirent-update.rule

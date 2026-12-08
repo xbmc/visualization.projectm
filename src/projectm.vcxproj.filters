@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\a954dd910d4517111c83f80509a3c1cb\projectm-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\a954dd910d4517111c83f80509a3c1cb\projectm-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\a954dd910d4517111c83f80509a3c1cb\projectm-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\a954dd910d4517111c83f80509a3c1cb\projectm-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\a954dd910d4517111c83f80509a3c1cb\projectm-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\a954dd910d4517111c83f80509a3c1cb\projectm-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\a954dd910d4517111c83f80509a3c1cb\projectm-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\520e4ee9026c1764bac2106fb4bd4d44\projectm-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\7bc1c52cce40debe878f5249867b7ab0\projectm.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\kodiDev\kodi\cmake\addons\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\kodiDev\visualization.projectm\src\CMakeFiles\projectm" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{BA55E479-B572-3E9F-95AE-DA065A0F9B7F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

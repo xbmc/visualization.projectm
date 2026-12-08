@@ -1,0 +1,14 @@
+# Target labels
+ visualization.milkdrop
+# Source files and their labels
+D:/kodiDev/visualization.projectm/src/CMakeFiles/visualization.milkdrop
+D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/visualization.milkdrop.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/visualization.milkdrop-complete.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/67937e55f7544c1013821e50b6c33e38/visualization.milkdrop-build.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/67937e55f7544c1013821e50b6c33e38/visualization.milkdrop-configure.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/67937e55f7544c1013821e50b6c33e38/visualization.milkdrop-download.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/67937e55f7544c1013821e50b6c33e38/visualization.milkdrop-forcebuild.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/67937e55f7544c1013821e50b6c33e38/visualization.milkdrop-install.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/67937e55f7544c1013821e50b6c33e38/visualization.milkdrop-mkdir.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/67937e55f7544c1013821e50b6c33e38/visualization.milkdrop-patch.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/67937e55f7544c1013821e50b6c33e38/visualization.milkdrop-update.rule

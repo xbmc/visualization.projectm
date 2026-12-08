@@ -1,0 +1,13 @@
+# Target labels
+ glm
+# Source files and their labels
+D:/kodiDev/visualization.projectm/src/CMakeFiles/glm
+D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/glm.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/glm-complete.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/4fb74fb061f36732c64bdd1c6b85bb39/glm-build.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/4fb74fb061f36732c64bdd1c6b85bb39/glm-configure.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/4fb74fb061f36732c64bdd1c6b85bb39/glm-download.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/4fb74fb061f36732c64bdd1c6b85bb39/glm-install.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/4fb74fb061f36732c64bdd1c6b85bb39/glm-mkdir.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/4fb74fb061f36732c64bdd1c6b85bb39/glm-patch.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/4fb74fb061f36732c64bdd1c6b85bb39/glm-update.rule

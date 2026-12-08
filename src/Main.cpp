@@ -45,13 +45,38 @@ d4rk@xbmc.org
 //-- Create -------------------------------------------------------------------
 // Called once when the visualisation is created by Kodi. Do any setup here.
 //-----------------------------------------------------------------------------
+namespace
+{
+/*!
+ * Maps the "beat_sens" setting to libprojectM 3.x's beatSensitivity.
+ *
+ * libprojectM 3.1.12 expects ~1.0 (its default; its own keyboard control clamps to 0..5). It multiplies
+ * bass/mid/treb/vol by this factor AND, every frame, the persistent *_att smoothing state as well, so
+ * the result is extremely steep: 1.0 -> mean bass_att ~0.65, 1.2 -> ~1.1, 1.5 -> ~3.9 and anything
+ * >= ~1.7 pins bass_att/mid_att/treb_att at the clamp value of 100 permanently (even through silence).
+ * The old mapping (setting * 2, i.e. 40 by default) therefore ran every audio-reactive preset saturated.
+ * The setting value is treated as "twentieths", so the default of 20 gives the library default of 1.0,
+ * and the useful range is capped below the point where the response explodes.
+ */
+float MapBeatSensitivity(int settingValue)
+{
+  const float value = static_cast<float>(settingValue) / 20.0f;
+  return value < 0.0f ? 0.0f : (value > 1.25f ? 1.25f : value);
+}
+} // namespace
+
 CVisualizationProjectM::CVisualizationProjectM()
   : m_projectM(nullptr),
     m_UserPackFolder(false)
 {
   m_configPM.meshX = gx;
   m_configPM.meshY = gy;
-  m_configPM.fps = fps;
+  m_targetFps = kodi::addon::GetSettingInt("max_fps");
+  if (m_targetFps < minFps || m_targetFps > maxFps)
+    m_targetFps = defaultFps;
+  // This value is also exposed to presets as the read-only "fps" variable, so keep it truthful.
+  m_configPM.fps = m_targetFps;
+  m_pacer.SetTargetFps(m_targetFps);
   m_configPM.windowWidth = Width();
   m_configPM.windowHeight = Height();
   m_configPM.aspectCorrection = true;
@@ -74,7 +99,7 @@ CVisualizationProjectM::CVisualizationProjectM()
 
   ChoosePresetPack(kodi::addon::GetSettingInt("preset_pack"));
   ChooseUserPresetFolder(kodi::addon::GetSettingString("user_preset_folder"));
-  m_configPM.beatSensitivity = kodi::addon::GetSettingInt("beat_sens") * 2;
+  m_configPM.beatSensitivity = MapBeatSensitivity(kodi::addon::GetSettingInt("beat_sens"));
 
 #ifndef _WIN32
   InitProjectM();
@@ -99,6 +124,7 @@ CVisualizationProjectM::~CVisualizationProjectM()
 
 bool CVisualizationProjectM::Start(int channels, int samplesPerSec, int bitsPerSample, const std::string& songName)
 {
+  m_pacer.Reset();
 #ifdef _WIN32
   InitProjectM();
 
@@ -128,10 +154,13 @@ void CVisualizationProjectM::AudioData(const float* pAudioData, size_t iAudioDat
 //-----------------------------------------------------------------------------
 void CVisualizationProjectM::Render()
 {
-  std::unique_lock<std::mutex> lock(m_pmMutex);
-  if (m_projectM)
+  bool rendered = false;
   {
-    m_projectM->renderFrame();
+    std::unique_lock<std::mutex> lock(m_pmMutex);
+    if (m_projectM)
+    {
+      m_projectM->renderFrame();
+      rendered = true;
 #ifdef DEBUG
       unsigned preset;
       m_projectM->selectedPresetIndex(preset);
@@ -139,7 +168,15 @@ void CVisualizationProjectM::Render()
         CLog::Log(ADDON_LOG_DEBUG,"PROJECTM - Changed preset to: %s",g_presets[preset]);
       m_lastLoggedPresetIdx = preset;
 #endif
+    }
   }
+
+  // Kodi calls us once per (vsync locked) GUI frame, i.e. at the display refresh
+  // rate. Presets advance once per rendered frame, so cap the rate here.
+  // Must be done WITHOUT m_pmMutex held: AudioData() is called from Kodi's
+  // audio engine thread and must never wait for a sleeping render thread.
+  if (rendered)
+    m_pacer.EndFrame();
 }
 
 bool CVisualizationProjectM::LoadPreset(int select)
@@ -252,15 +289,24 @@ ADDON_STATUS CVisualizationProjectM::SetSetting(const std::string& settingName, 
     else if (settingName == "last_preset_folder")
       m_lastPresetDir = settingValue.GetString();
     else if (settingName == "smooth_duration")
-      m_configPM.smoothPresetDuration = (settingValue.GetInt() * 5 + 5);
+      m_configPM.smoothPresetDuration = settingValue.GetInt();
     else if (settingName == "preset_duration")
-      m_configPM.presetDuration = (settingValue.GetInt() * 5 + 5);
+      m_configPM.presetDuration = settingValue.GetInt();
     else if (settingName == "preset_pack")
       ChoosePresetPack(settingValue.GetInt());
     else if (settingName == "user_preset_folder")
       ChooseUserPresetFolder(settingValue.GetString());
+    else if (settingName == "max_fps")
+    {
+      int value = settingValue.GetInt();
+      if (value < minFps || value > maxFps)
+        value = defaultFps;
+      m_targetFps = value;
+      m_configPM.fps = value; // picked up by the next InitProjectM() (see beat_sens below)
+      m_pacer.SetTargetFps(value); // pacing itself changes immediately
+    }
     else if (settingName == "beat_sens")
-      m_configPM.beatSensitivity = settingValue.GetInt() * 2;
+      m_configPM.beatSensitivity = MapBeatSensitivity(settingValue.GetInt());
   }
   if (settingName == "beat_sens" && !m_shutdown) // becomes changed in future by a additional value on function
   {
@@ -333,6 +379,7 @@ void CVisualizationProjectM::ChoosePresetPack(int pvalue)
     case 5:
       m_UserPackFolder = false;
       m_configPM.presetURL = kodi::addon::GetAddonPath("resources/projectM/presets/presets_projectM");
+      break;
 
     case 6:
       m_UserPackFolder = false;

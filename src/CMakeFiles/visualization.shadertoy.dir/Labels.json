@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/visualization.shadertoy"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/visualization.shadertoy.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/visualization.shadertoy-complete.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/c3c80f88747830671e8c014e450ed9b1/visualization.shadertoy-build.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/c3c80f88747830671e8c014e450ed9b1/visualization.shadertoy-configure.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/c3c80f88747830671e8c014e450ed9b1/visualization.shadertoy-download.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/c3c80f88747830671e8c014e450ed9b1/visualization.shadertoy-forcebuild.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/c3c80f88747830671e8c014e450ed9b1/visualization.shadertoy-install.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/c3c80f88747830671e8c014e450ed9b1/visualization.shadertoy-mkdir.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/c3c80f88747830671e8c014e450ed9b1/visualization.shadertoy-patch.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/c3c80f88747830671e8c014e450ed9b1/visualization.shadertoy-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"visualization.shadertoy"
+		],
+		"name" : "visualization.shadertoy"
+	}
+}

@@ -1,0 +1,6 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-3.31/Modules/ExternalProject.cmake
+D:/kodiDev/kodi/cmake/addons/depends/CMakeLists.txt
+D:/kodiDev/kodi/cmake/addons/depends/windows/CMakeLists.txt
+D:/kodiDev/kodi/cmake/scripts/common/CheckTargetPlatform.cmake
+D:/kodiDev/kodi/cmake/scripts/common/HandleDepends.cmake

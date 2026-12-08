@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/visualization.milkdrop2"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/visualization.milkdrop2.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/visualization.milkdrop2-complete.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/f7b155bfcb7bdbd9dbea333335341f2e/visualization.milkdrop2-build.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/f7b155bfcb7bdbd9dbea333335341f2e/visualization.milkdrop2-configure.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/f7b155bfcb7bdbd9dbea333335341f2e/visualization.milkdrop2-download.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/f7b155bfcb7bdbd9dbea333335341f2e/visualization.milkdrop2-forcebuild.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/f7b155bfcb7bdbd9dbea333335341f2e/visualization.milkdrop2-install.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/f7b155bfcb7bdbd9dbea333335341f2e/visualization.milkdrop2-mkdir.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/f7b155bfcb7bdbd9dbea333335341f2e/visualization.milkdrop2-patch.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/f7b155bfcb7bdbd9dbea333335341f2e/visualization.milkdrop2-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"visualization.milkdrop2"
+		],
+		"name" : "visualization.milkdrop2"
+	}
+}

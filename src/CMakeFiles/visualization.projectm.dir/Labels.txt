@@ -1,0 +1,14 @@
+# Target labels
+ visualization.projectm
+# Source files and their labels
+D:/kodiDev/visualization.projectm/src/CMakeFiles/visualization.projectm
+D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/visualization.projectm.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/visualization.projectm-complete.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/d4424b57d1518b93e27d9dfaef7c3731/visualization.projectm-build.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/d4424b57d1518b93e27d9dfaef7c3731/visualization.projectm-configure.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/d4424b57d1518b93e27d9dfaef7c3731/visualization.projectm-download.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/d4424b57d1518b93e27d9dfaef7c3731/visualization.projectm-forcebuild.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/d4424b57d1518b93e27d9dfaef7c3731/visualization.projectm-install.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/d4424b57d1518b93e27d9dfaef7c3731/visualization.projectm-mkdir.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/d4424b57d1518b93e27d9dfaef7c3731/visualization.projectm-patch.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/d4424b57d1518b93e27d9dfaef7c3731/visualization.projectm-update.rule

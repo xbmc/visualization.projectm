@@ -1,0 +1,14 @@
+# Target labels
+ visualization.matrix
+# Source files and their labels
+D:/kodiDev/visualization.projectm/src/CMakeFiles/visualization.matrix
+D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/visualization.matrix.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/visualization.matrix-complete.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/36f3bace1d40a0ed96a6a4ececb372b0/visualization.matrix-build.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/36f3bace1d40a0ed96a6a4ececb372b0/visualization.matrix-configure.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/36f3bace1d40a0ed96a6a4ececb372b0/visualization.matrix-download.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/36f3bace1d40a0ed96a6a4ececb372b0/visualization.matrix-forcebuild.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/36f3bace1d40a0ed96a6a4ececb372b0/visualization.matrix-install.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/36f3bace1d40a0ed96a6a4ececb372b0/visualization.matrix-mkdir.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/36f3bace1d40a0ed96a6a4ececb372b0/visualization.matrix-patch.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/36f3bace1d40a0ed96a6a4ececb372b0/visualization.matrix-update.rule

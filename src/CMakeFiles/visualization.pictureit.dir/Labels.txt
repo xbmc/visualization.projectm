@@ -1,0 +1,14 @@
+# Target labels
+ visualization.pictureit
+# Source files and their labels
+D:/kodiDev/visualization.projectm/src/CMakeFiles/visualization.pictureit
+D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/visualization.pictureit.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/visualization.pictureit-complete.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/6b752b273ef6d8f341271267909f85e2/visualization.pictureit-build.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/6b752b273ef6d8f341271267909f85e2/visualization.pictureit-configure.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/6b752b273ef6d8f341271267909f85e2/visualization.pictureit-download.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/6b752b273ef6d8f341271267909f85e2/visualization.pictureit-forcebuild.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/6b752b273ef6d8f341271267909f85e2/visualization.pictureit-install.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/6b752b273ef6d8f341271267909f85e2/visualization.pictureit-mkdir.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/6b752b273ef6d8f341271267909f85e2/visualization.pictureit-patch.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/6b752b273ef6d8f341271267909f85e2/visualization.pictureit-update.rule

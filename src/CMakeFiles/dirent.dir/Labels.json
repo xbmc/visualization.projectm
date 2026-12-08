@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/dirent"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/dirent.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/dirent-complete.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/5526b306d1505ec2dbcb21646df856e6/dirent-build.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/5526b306d1505ec2dbcb21646df856e6/dirent-configure.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/5526b306d1505ec2dbcb21646df856e6/dirent-download.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/5526b306d1505ec2dbcb21646df856e6/dirent-install.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/5526b306d1505ec2dbcb21646df856e6/dirent-mkdir.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/5526b306d1505ec2dbcb21646df856e6/dirent-patch.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/5526b306d1505ec2dbcb21646df856e6/dirent-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"dirent"
+		],
+		"name" : "dirent"
+	}
+}

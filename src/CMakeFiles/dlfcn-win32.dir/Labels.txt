@@ -1,0 +1,13 @@
+# Target labels
+ dlfcn-win32
+# Source files and their labels
+D:/kodiDev/visualization.projectm/src/CMakeFiles/dlfcn-win32
+D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/dlfcn-win32.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/dlfcn-win32-complete.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/871d7065625eff05943049bf2f31cc9f/dlfcn-win32-build.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/871d7065625eff05943049bf2f31cc9f/dlfcn-win32-configure.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/871d7065625eff05943049bf2f31cc9f/dlfcn-win32-download.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/871d7065625eff05943049bf2f31cc9f/dlfcn-win32-install.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/871d7065625eff05943049bf2f31cc9f/dlfcn-win32-mkdir.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/871d7065625eff05943049bf2f31cc9f/dlfcn-win32-patch.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/871d7065625eff05943049bf2f31cc9f/dlfcn-win32-update.rule

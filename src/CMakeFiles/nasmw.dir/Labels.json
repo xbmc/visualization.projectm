@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/nasmw"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/nasmw.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/nasmw-complete.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/62ad82dfb05e2eaf158926fb6b2dbe2d/nasmw-build.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/62ad82dfb05e2eaf158926fb6b2dbe2d/nasmw-configure.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/62ad82dfb05e2eaf158926fb6b2dbe2d/nasmw-download.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/62ad82dfb05e2eaf158926fb6b2dbe2d/nasmw-install.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/62ad82dfb05e2eaf158926fb6b2dbe2d/nasmw-mkdir.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/62ad82dfb05e2eaf158926fb6b2dbe2d/nasmw-patch.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/62ad82dfb05e2eaf158926fb6b2dbe2d/nasmw-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"nasmw"
+		],
+		"name" : "nasmw"
+	}
+}

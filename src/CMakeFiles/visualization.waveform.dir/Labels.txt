@@ -1,0 +1,14 @@
+# Target labels
+ visualization.waveform
+# Source files and their labels
+D:/kodiDev/visualization.projectm/src/CMakeFiles/visualization.waveform
+D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/visualization.waveform.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/visualization.waveform-complete.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/301e24d99ca0e020b0a017a488578a6d/visualization.waveform-build.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/301e24d99ca0e020b0a017a488578a6d/visualization.waveform-configure.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/301e24d99ca0e020b0a017a488578a6d/visualization.waveform-download.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/301e24d99ca0e020b0a017a488578a6d/visualization.waveform-forcebuild.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/301e24d99ca0e020b0a017a488578a6d/visualization.waveform-install.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/301e24d99ca0e020b0a017a488578a6d/visualization.waveform-mkdir.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/301e24d99ca0e020b0a017a488578a6d/visualization.waveform-patch.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/301e24d99ca0e020b0a017a488578a6d/visualization.waveform-update.rule

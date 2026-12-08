@@ -1,0 +1,13 @@
+# Target labels
+ projectm
+# Source files and their labels
+D:/kodiDev/visualization.projectm/src/CMakeFiles/projectm
+D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/projectm.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/projectm-complete.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/a954dd910d4517111c83f80509a3c1cb/projectm-build.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/a954dd910d4517111c83f80509a3c1cb/projectm-configure.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/a954dd910d4517111c83f80509a3c1cb/projectm-download.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/a954dd910d4517111c83f80509a3c1cb/projectm-install.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/a954dd910d4517111c83f80509a3c1cb/projectm-mkdir.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/a954dd910d4517111c83f80509a3c1cb/projectm-patch.rule
+D:/kodiDev/visualization.projectm/src/CMakeFiles/a954dd910d4517111c83f80509a3c1cb/projectm-update.rule

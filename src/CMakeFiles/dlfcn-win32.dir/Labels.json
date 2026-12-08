@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/dlfcn-win32"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/7bc1c52cce40debe878f5249867b7ab0/dlfcn-win32.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/520e4ee9026c1764bac2106fb4bd4d44/dlfcn-win32-complete.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/871d7065625eff05943049bf2f31cc9f/dlfcn-win32-build.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/871d7065625eff05943049bf2f31cc9f/dlfcn-win32-configure.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/871d7065625eff05943049bf2f31cc9f/dlfcn-win32-download.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/871d7065625eff05943049bf2f31cc9f/dlfcn-win32-install.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/871d7065625eff05943049bf2f31cc9f/dlfcn-win32-mkdir.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/871d7065625eff05943049bf2f31cc9f/dlfcn-win32-patch.rule"
+		},
+		{
+			"file" : "D:/kodiDev/visualization.projectm/src/CMakeFiles/871d7065625eff05943049bf2f31cc9f/dlfcn-win32-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"dlfcn-win32"
+		],
+		"name" : "dlfcn-win32"
+	}
+}
